@@ -4,6 +4,9 @@
 - 키워드 정보 종류 (프로필, 작품 활동, 수록곡 등)
 - 키워드 종류에 따른 세부 컴포넌트
 ## 세부 컴포넌트
+- [인물](https://github.com/jam0128/fe-dev-team6/wiki/keyword-person)
+- [뮤직](https://github.com/jam0128/fe-dev-team6/wiki/keyword-music)
+- [동물](https://github.com/jam0128/fe-dev-team6/wiki/keyword-animal)
 ### 인물
 #### 프로필 컴포넌트
 인물의 프로필을 보여주는 Components
