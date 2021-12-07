@@ -19,4 +19,6 @@
 ### 컴포넌트 구현
 [Posts Components](https://github.com/jam0128/fe-dev-team6/wiki/Posts-Component) Tool을 이용해서 구현됨.
 
-가장 기본적인 형태의 Post Component
+기본적인 형태의 Posts Component 각 게시글 하단에 element (작성자의 다른 컨텐츠) 추가된 형태
+
+다른 컨텐츠가 없다면 하단에 element는 구현되지 않음.
