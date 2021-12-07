@@ -1,3 +1,5 @@
+Components는 semantic UI에 개별적인 style을 적용해서 구현됨.
+
 ### Components 종류
 
 #### 검색어에 따라 다르게 나타나는 component
