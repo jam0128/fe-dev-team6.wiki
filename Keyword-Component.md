@@ -8,6 +8,4 @@
 - [뮤직](https://github.com/jam0128/fe-dev-team6/wiki/Keyword-Music)
 - [동물](https://github.com/jam0128/fe-dev-team6/wiki/Keyword-Animal)
 
-### 동물
-#### 기본정보 컴포넌트
-#### 함께 찾은 품종 컴포넌트
+각 컴포넌트 우측상단 버튼을 누르면 해당 컴포넌트 정보 결과 페이지로 이동
