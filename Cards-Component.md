@@ -9,4 +9,4 @@ Card가 수평 방향으로 나열되어 있는 형태의 Component들을 구현
 - 좌우 스크롤을 통해서 다른 컨텐츠 확인 가능
 
 ### 컴포넌트 구현
-semantic UI의 Container, Card, Image, Grid를 이용해서 구현
+semantic UI의 Card, Grid 등을 이용해서 구현
